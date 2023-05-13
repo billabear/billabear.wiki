@@ -33,3 +33,9 @@ It is possible to work around this and to use the date of the invoice the paymen
 **TL;DR; - The payments created because of the time clock simulation will appear up for the real-time you created them and not the simulated time you created them.**
 
 ## Lesson 5 - The customers will not appear on the customer API list
+
+Customers created with the time clock will not appear in the customer API list while payments and other artefacts will.
+
+Upon completion of the time clock the customer will be deleted and so will all the other data, except for payments which as we know ignores the test clock.
+
+**TL;DR; Data created with a test clock are not API friendly and will not appear in any API response and will be deleted upon completion of the time clock.**
