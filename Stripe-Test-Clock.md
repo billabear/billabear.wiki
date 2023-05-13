@@ -16,6 +16,20 @@ This means that when you advance the test clock you must wait for it to be advan
 
 **TL;DR; The test clock advancement is not instant. You must wait for the status of the test clock to no longer be advancing to do further calls.**
 
-## Lesson 3 - You can only advance in increments of a maximum 2-months or 2-years.
+## Lesson 3 - You can only advance in increments of a maximum 2 intervals.
+
+You can only advance the time clock a maximum of two intervals. So if you've got monthly subscriptions attached to the test clock you can only advance it a maximum of 2 months. If you've got weekly subscriptions it's 2 weeks and so on.
+
+So if you're wanting to do multiple years of a monthly subscription you need to loop through your calls to the advance test clock.
+
+**TL;DR; You have to loop through calls to advance the test clock if you're wanting to simulate large periods of time.**
 
 ## Lesson 4 - The payments ignore the test clock
+
+If you're wanting to create a history of payments to simulate what a real company's payment history would look like that is not possible. Since the payments will ignore the test clock. It's not possible to charge a card using the test clock and any payments created because of advancing the test clock will be assigned to the real-time of creation and not the simulated time.
+
+It is possible to work around this and to use the date of the invoice the payment is attached to. However, your stripe dashboard will look invalid and any attempt to use the payment data will fail.
+
+**TL;DR; - The payments created because of the time clock simulation will appear up for the real-time you created them and not the simulated time you created them.**
+
+## Lesson 5 - The customers will not appear on the customer API list
