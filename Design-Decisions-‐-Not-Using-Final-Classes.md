@@ -1,4 +1,8 @@
-In Parthenon, which BillaBear extends, there was a decision to use final classes - [explained here](https://github.com/getparthenon/parthenon/wiki/Design-Decisions:-Final-classes). This decision was not carried over to BillaBear. Here I'll explain why final classes aren't used as they are used in Parthenon.
+## Decision
+
+> The decision was made to not use final classes.
+
+<!--truncate-->
 
 ## Application not Library
 
