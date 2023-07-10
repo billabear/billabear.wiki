@@ -12,6 +12,6 @@ BillaBear is a standalone billing application that provides a UI for administrat
 
 ### Delivery
 
-Parthenon being a library means it's managed and controlled by composer. It's held in the vendor directory and it's known that any changes you make in the vendor repository are generally temporary as a `composer update`. It makes it more work to just remove a final keyword than
+Parthenon being a library means it's managed and controlled by composer. It's held in the vendor directory and it's known that any changes you make in the vendor repository are generally temporary as a `composer update`. It makes it more work to just remove a final keyword than if it's in your normal code and it's more obvious that you're doing something not supported because to keep your changes you need to do something out of the ordinary.
 
-BillaBear is installed by getting the entire code. If you're going to customise it, all the code is held in places that won't be replaced unless they specifically decide to replace everything.
+BillaBear is installed by getting the entire code. If you're going to customise it, all the code is held in places that won't be replaced unless they specifically decide to replace everything. If you're making changes to it you're stepping outside the norm of how you use standalone applications. Adding finals doesn't really change anything since people are more likely to edit the original file instead of extending to to modify things.
