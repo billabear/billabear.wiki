@@ -13,3 +13,5 @@ BillaBear is a standalone billing application that provides a UI for administrat
 ### Delivery
 
 Parthenon being a library means it's managed and controlled by composer. It's held in the vendor directory and it's known that any changes you make in the vendor repository are generally temporary as a `composer update`. It makes it more work to just remove a final keyword than
+
+BillaBear is installed by getting the entire code. If you're going to customise it, all the code is held in places that won't be replaced unless they specifically decide to replace everything.
